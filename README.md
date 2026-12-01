@@ -6,8 +6,9 @@
 
 ## Live Links & Repository
 
-- **Live Vercel Deployment:** *Pending final deployment link update*
-- **GitHub Repository (`marketpilot-enterprise-abm`):** *See deployment notes below*
+- **Live Vercel Deployment:** [https://marketpilot-enterprise-abm.vercel.app](https://marketpilot-enterprise-abm.vercel.app)
+- **Vercel Deployment Inspector:** `jainyadul-2706s-projects/marketpilot-enterprise-abm`
+- **GitHub Repository (`marketpilot-enterprise-abm`):** Local Git repository initialized on `main`; GitHub CLI (`gh`) was not installed on this workstation, so see [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) for the exact two-line `gh repo create` / `git push` commands to publish publicly under `Yadul12/marketpilot-enterprise-abm`.
 
 ---
 

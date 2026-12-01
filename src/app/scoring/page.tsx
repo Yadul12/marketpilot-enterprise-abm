@@ -39,6 +39,18 @@ import type { AccountScoreResult, AccountTier, IndustryCategory, SalesOpsMaturit
 
 const RADAR_COLORS = ["#1D4ED8", "#059669", "#D97706", "#0F172A"];
 
+const SHORT_RADAR_LABELS: Record<string, string> = {
+  industryFit: "Industry Fit",
+  companyScale: "Scale",
+  retailDistributionFootprint: "Retail Reach",
+  distributorComplexity: "Dist. Complexity",
+  geographicPresence: "Geography",
+  skuComplexity: "SKU Depth",
+  fieldSalesforceRequirements: "Field Sales",
+  digitalTransformationReadiness: "Digital Readiness",
+  potentialValueOfAutomation: "Automation Value",
+};
+
 export default function AccountScoringPage() {
   const {
     accounts,
@@ -110,7 +122,7 @@ export default function AccountScoringPage() {
   const radarData = useMemo(() => {
     return ICP_CRITERIA_META.map((meta) => {
       const row: Record<string, string | number> = {
-        criterion: meta.label.replace("Distribution ", "Dist. ").replace("Transformation ", "Digital "),
+        criterion: SHORT_RADAR_LABELS[meta.key] ?? meta.label,
       };
       for (const res of comparedResults) {
         const b = res.breakdown.find((x) => x.key === meta.key);
