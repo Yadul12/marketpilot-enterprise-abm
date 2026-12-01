@@ -1,0 +1,35 @@
+id,companyName,website,headquarters,country,region,industry,distributionComplexity,salesOperationsMaturity,researchVerificationStatus,isSimulatedRecord,industryFit,companyScale,retailDistributionFootprint,distributorComplexity,geographicPresence,skuComplexity,fieldSalesforceRequirements,digitalTransformationReadiness,potentialValueOfAutomation
+acc-britannia,Britannia Industries,https://www.britannia.co.in,"Bengaluru, Karnataka",India,South Asia,Snacks and confectionery,Very High,Established,Verified Public Profile,false,96,92,95,91,86,88,94,82,91
+acc-dabur,Dabur India,https://www.dabur.com,"Ghaziabad, Uttar Pradesh",India,South Asia,Personal care,Very High,Established,Verified Public Profile,false,93,90,92,93,88,91,90,80,89
+acc-marico,Marico Limited,https://marico.com,"Mumbai, Maharashtra",India,South Asia,Personal care,High,Advanced,Verified Public Profile,false,92,88,90,86,85,84,87,88,87
+acc-gcpl,Godrej Consumer Products,https://www.godrejcp.com,"Mumbai, Maharashtra",India,South Asia,Home care,Very High,Established,Verified Public Profile,false,94,91,91,92,94,86,89,83,90
+acc-tataconsumer,Tata Consumer Products,https://www.tataconsumer.com,"Mumbai, Maharashtra",India,South Asia,Beverages,Very High,Established,Verified Public Profile,false,95,93,92,90,87,89,91,84,88
+acc-parle,Parle Products,https://www.parleproducts.com,"Mumbai, Maharashtra",India,South Asia,Snacks and confectionery,Very High,Developing,Verified Public Profile,false,96,92,97,94,84,82,95,68,93
+acc-emami,Emami Limited,https://www.emamiltd.in,"Kolkata, West Bengal",India,South Asia,Personal care,High,Developing,Verified Public Profile,false,90,80,88,85,79,83,86,70,86
+acc-amul,Amul (GCMMF),https://amul.com,"Anand, Gujarat",India,South Asia,Dairy,Very High,Established,Verified Public Profile,false,92,96,94,96,85,90,88,76,90
+acc-hatsun,Hatsun Agro Product,https://www.hap.in,"Chennai, Tamil Nadu",India,South Asia,Dairy,High,Developing,Verified Public Profile,false,78,72,70,74,58,72,70,65,74
+acc-haldirams,Haldiram's,https://www.haldirams.com,Noida / Nagpur,India,South Asia,Snacks and confectionery,High,Developing,Partially Verified,false,94,87,88,87,80,92,86,67,89
+acc-bikaji,Bikaji Foods International,https://www.bikaji.com,"Bikaner, Rajasthan",India,South Asia,Snacks and confectionery,High,Developing,Verified Public Profile,false,80,66,71,70,62,74,72,68,73
+acc-jyothy,Jyothy Labs,https://www.jyothylabs.com,"Mumbai, Maharashtra",India,South Asia,Home care,High,Established,Verified Public Profile,false,79,68,72,71,66,68,72,70,72
+acc-indofood,Indofood CBP Sukses Makmur,https://www.indofoodcbp.com,Jakarta,Indonesia,Southeast Asia,Packaged food,Very High,Established,Verified Public Profile,false,95,94,94,95,90,91,92,79,92
+acc-mayora,Mayora Indah,https://www.mayoraindah.co.id,Jakarta,Indonesia,Southeast Asia,Snacks and confectionery,High,Developing,Verified Public Profile,false,92,84,88,85,86,82,84,71,86
+acc-urc,Universal Robina Corporation,https://www.urc.com.ph,"Quezon City, Metro Manila",Philippines,Southeast Asia,Snacks and confectionery,Very High,Established,Verified Public Profile,false,93,86,89,89,87,86,88,78,88
+acc-thaiunion,Thai Union Group,https://www.thaiunion.com,Samut Sakhon,Thailand,Southeast Asia,Packaged food,Medium,Established,Verified Public Profile,false,62,74,44,42,70,56,42,64,50
+acc-almarai,Almarai,https://www.almarai.com,Riyadh,Saudi Arabia,MENA,Dairy,Very High,Advanced,Verified Public Profile,false,91,94,89,88,83,87,91,89,88
+acc-agthia,Agthia Group,https://www.agthia.com,Abu Dhabi,United Arab Emirates,MENA,Beverages,High,Established,Verified Public Profile,false,78,72,68,71,70,71,69,75,72
+acc-bimbo,Grupo Bimbo,https://www.grupobimbo.com,Mexico City,Mexico,LATAM,Packaged food,Very High,Advanced,Verified Public Profile,false,95,98,98,92,96,90,97,88,94
+acc-nutresa,Grupo Nutresa,https://gruponutresa.com,Medellin,Colombia,LATAM,Snacks and confectionery,Very High,Established,Verified Public Profile,false,91,85,88,87,82,89,87,79,86
+acc-tigerbrands,Tiger Brands,https://www.tigerbrands.com,Johannesburg,South Africa,Africa,Consumer staples,High,Developing,Verified Public Profile,false,77,72,70,72,64,72,70,64,71
+acc-orkla,Orkla ASA,https://www.orkla.com,Oslo,Norway,Europe,Packaged food,Medium,Advanced,Verified Public Profile,false,60,72,38,36,68,62,38,74,48
+acc-suntory,Suntory Beverage & Food,https://www.suntory.com/sbf,Tokyo,Japan,East Asia,Beverages,High,Advanced,Verified Public Profile,false,88,94,84,79,90,82,78,88,81
+acc-lotte,Lotte Wellfood,https://www.lottewellfood.com,Seoul,South Korea,East Asia,Snacks and confectionery,High,Established,Verified Public Profile,false,79,75,71,72,72,74,69,70,73
+acc-patanjali,Patanjali Foods,https://www.patanjalifoods.com,"Indore, Madhya Pradesh",India,South Asia,Consumer staples,High,Developing,Verified Public Profile,false,76,78,71,73,68,66,70,58,71
+acc-aachi,Aachi Masala Foods,https://www.aachigroup.com,"Chennai, Tamil Nadu",India,South Asia,Consumer staples,High,Developing,Partially Verified,false,78,64,72,71,58,76,71,59,72
+acc-wipro-consumer,Wipro Consumer Care & Lighting,https://wiproconsumercare.com,"Bengaluru, Karnataka",India,South Asia,Personal care,High,Established,Verified Public Profile,false,78,74,73,71,74,72,70,72,73
+acc-natura,Natura &Co,https://www.naturaeco.com,Sao Paulo,Brazil,LATAM,Personal care,Medium,Advanced,Verified Public Profile,false,58,74,40,36,70,68,42,78,52
+acc-demo-verve,Verve Harvest Foods [Demo Account],https://verveharvest-demo.example.com,"Chicago, Illinois",United States,North America,Packaged food,Medium,Developing,Fictional Demo Record,true,62,52,44,46,52,56,46,64,52
+acc-demo-monsoon,Monsoon Mist Beverages [Demo Account],https://monsoonmist-demo.example.com,Kuala Lumpur,Malaysia,Southeast Asia,Beverages,High,Developing,Fictional Demo Record,true,77,60,67,70,60,66,68,66,71
+acc-demo-alpine,Alpine Crest Dairy Co. [Demo Account],https://alpinecrest-demo.example.com,Munich,Germany,Europe,Dairy,Low,Advanced,Fictional Demo Record,true,68,66,42,36,55,60,40,82,52
+acc-demo-pureleaf,PureLeaf Home Essentials [Demo Account],https://pureleafhome-demo.example.com,Campinas,Brazil,LATAM,Home care,High,Developing,Fictional Demo Record,true,76,62,68,71,64,65,69,62,71
+acc-demo-goldengrain,Golden Grain Staples Ltd. [Demo Account],https://goldengrain-demo.example.com,Nairobi,Kenya,Africa,Consumer staples,Very High,Nascent,Fictional Demo Record,true,78,58,71,74,60,56,72,48,72
+acc-demo-suncrunch,SunCrunch Confectionery [Demo Account],https://suncrunch-demo.example.com,Ho Chi Minh City,Vietnam,Southeast Asia,Snacks and confectionery,High,Developing,Fictional Demo Record,true,90,68,84,83,70,77,85,67,86

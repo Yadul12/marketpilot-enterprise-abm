@@ -1,0 +1,219 @@
+{
+  "total_records": 34,
+  "excluded_records": 0,
+  "eligible_accounts": 34,
+  "avg_fit_score": 76.76,
+  "tier_breakdown": {
+    "Tier 1": 17,
+    "Tier 2": 12,
+    "Tier 3": 5
+  },
+  "top_10_accounts": [
+    {
+      "companyName": "Grupo Bimbo",
+      "country": "Mexico",
+      "industry": "Packaged food",
+      "totalScore": 94.5,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Indofood CBP Sukses Makmur",
+      "country": "Indonesia",
+      "industry": "Packaged food",
+      "totalScore": 92.0,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Britannia Industries",
+      "country": "India",
+      "industry": "Snacks and confectionery",
+      "totalScore": 91.2,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Parle Products",
+      "country": "India",
+      "industry": "Snacks and confectionery",
+      "totalScore": 90.4,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Amul (GCMMF)",
+      "country": "India",
+      "industry": "Dairy",
+      "totalScore": 90.4,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Godrej Consumer Products",
+      "country": "India",
+      "industry": "Home care",
+      "totalScore": 90.3,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Tata Consumer Products",
+      "country": "India",
+      "industry": "Beverages",
+      "totalScore": 90.3,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Dabur India",
+      "country": "India",
+      "industry": "Personal care",
+      "totalScore": 90.1,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Almarai",
+      "country": "Saudi Arabia",
+      "industry": "Dairy",
+      "totalScore": 89.0,
+      "tier": "Tier 1"
+    },
+    {
+      "companyName": "Marico Limited",
+      "country": "India",
+      "industry": "Personal care",
+      "totalScore": 87.6,
+      "tier": "Tier 1"
+    }
+  ],
+  "industry_breakdown": [
+    {
+      "industry": "Beverages",
+      "account_count": 4,
+      "avg_score": 78.47,
+      "tier_1_count": 2
+    },
+    {
+      "industry": "Consumer staples",
+      "account_count": 4,
+      "avg_score": 69.47,
+      "tier_1_count": 0
+    },
+    {
+      "industry": "Dairy",
+      "account_count": 4,
+      "avg_score": 75.92,
+      "tier_1_count": 2
+    },
+    {
+      "industry": "Home care",
+      "account_count": 3,
+      "avg_score": 76.5,
+      "tier_1_count": 1
+    },
+    {
+      "industry": "Packaged food",
+      "account_count": 5,
+      "avg_score": 69.02,
+      "tier_1_count": 2
+    },
+    {
+      "industry": "Personal care",
+      "account_count": 5,
+      "avg_score": 77.86,
+      "tier_1_count": 3
+    },
+    {
+      "industry": "Snacks and confectionery",
+      "account_count": 9,
+      "avg_score": 83.38,
+      "tier_1_count": 7
+    }
+  ],
+  "country_breakdown": [
+    {
+      "country": "India",
+      "account_count": 15,
+      "avg_score": 81.78
+    },
+    {
+      "country": "Brazil",
+      "account_count": 2,
+      "avg_score": 61.45
+    },
+    {
+      "country": "Indonesia",
+      "account_count": 2,
+      "avg_score": 88.4
+    },
+    {
+      "country": "Colombia",
+      "account_count": 1,
+      "avg_score": 86.4
+    },
+    {
+      "country": "Germany",
+      "account_count": 1,
+      "avg_score": 53.5
+    },
+    {
+      "country": "Japan",
+      "account_count": 1,
+      "avg_score": 84.4
+    },
+    {
+      "country": "Kenya",
+      "account_count": 1,
+      "avg_score": 66.9
+    },
+    {
+      "country": "Malaysia",
+      "account_count": 1,
+      "avg_score": 67.6
+    },
+    {
+      "country": "Mexico",
+      "account_count": 1,
+      "avg_score": 94.5
+    },
+    {
+      "country": "Norway",
+      "account_count": 1,
+      "avg_score": 52.6
+    },
+    {
+      "country": "Philippines",
+      "account_count": 1,
+      "avg_score": 87.6
+    },
+    {
+      "country": "Saudi Arabia",
+      "account_count": 1,
+      "avg_score": 89.0
+    },
+    {
+      "country": "South Africa",
+      "account_count": 1,
+      "avg_score": 70.6
+    },
+    {
+      "country": "South Korea",
+      "account_count": 1,
+      "avg_score": 72.7
+    },
+    {
+      "country": "Thailand",
+      "account_count": 1,
+      "avg_score": 54.3
+    },
+    {
+      "country": "United Arab Emirates",
+      "account_count": 1,
+      "avg_score": 71.6
+    },
+    {
+      "country": "United States",
+      "account_count": 1,
+      "avg_score": 51.7
+    },
+    {
+      "country": "Vietnam",
+      "account_count": 1,
+      "avg_score": 80.0
+    }
+  ]
+}
